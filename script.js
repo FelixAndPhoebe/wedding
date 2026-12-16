@@ -156,7 +156,7 @@
         height: 900,
       },
       {
-        src: 'assets/proposal-two-web.jpg',
+        src: 'assets/proposal_2.jpg',
         alt: 'Felix and Phoebe at the proposal in Seoul',
         caption: 'Our unforgettable memories',
         width: 900,

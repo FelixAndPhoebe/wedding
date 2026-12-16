@@ -1232,12 +1232,31 @@ button {
   border: 1px solid var(--line-gold);
 }
 
+.venue-photo-link {
+  display: block;
+  overflow: hidden;
+}
+
 .venue-photo img {
   display: block;
   width: 100%;
   height: auto;
   aspect-ratio: 16 / 9;
   object-fit: cover;
+  transition:
+    transform 0.7s var(--ease),
+    opacity 0.35s var(--ease);
+}
+
+.venue-photo-link:hover img,
+.venue-photo-link:focus-visible img {
+  opacity: 0.94;
+  transform: scale(1.02);
+}
+
+.venue-photo-link:focus-visible {
+  outline: 2px solid var(--gold-deep);
+  outline-offset: 3px;
 }
 
 .venue-photo figcaption {
@@ -2618,7 +2637,8 @@ button {
 
   .story-photo img,
   .story-photo-hint,
-  .story-frame figcaption {
+  .story-frame figcaption,
+  .venue-photo img {
     transition: none;
   }
 }
